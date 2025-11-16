@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-background: #f0f4f8;
+    --color-surface: #ffffff;
+    --color-primary: #7aa2f7;
+    --color-secondary: #e0f2fe;
+    --color-text: #3c4858;
+    --color-text-fixed: #6b7280;
+    --color-text-user: #5a7edb;
+    --color-error: #f77272;
+    --color-highlight: #e9eff5;
+    --color-border: #c5d3e0;
+  }
+
+  .dark {
+    --color-background: #2a3041;
+    --color-surface: #3c4858;
+    --color-primary: #7aa2f7;
+    --color-secondary: #3b4f76;
+    --color-text: #e0e7ff;
+    --color-text-fixed: #a9b1d6;
+    --color-text-user: #9ecef8;
+    --color-error: #f77272;
+    --color-highlight: #343c51;
+    --color-border: #565f79;
+  }
+}
+
+body {
+  @apply bg-background text-text transition-colors duration-300;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.cell-input {
+    caret-color: transparent;
+}
